@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "599250384581",
+    "project_id": "it-track-uvm",
+    "storage_bucket": "it-track-uvm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599250384581:android:742967c8b604a8e008a2ac",
+        "android_client_info": {
+          "package_name": "com.example.it_track"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLGQoNnGOQ0bj5GoXiEQXxV2ysq5BmGvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
